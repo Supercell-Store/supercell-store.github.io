@@ -1,0 +1,15 @@
+# *
+User-agent: *
+Allow: /
+Disallow: /account/
+Disallow: /clashofclans/checkout/
+Disallow: /clashroyale/checkout/
+Disallow: /hayday/checkout/
+Disallow: /brawlstars/checkout/
+Disallow: /queue/
+
+# Host
+Host: https://store.supercell.com
+
+# Sitemaps
+Sitemap: https://store.supercell.com/sitemap.xml
